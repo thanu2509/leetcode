@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/thanu2509/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/thanu2509/leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/thanu2509/leetcode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/thanu2509/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thanu2509/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/thanu2509/leetcode/tree/master/0027-remove-element) |
 | [0485-max-consecutive-ones](https://github.com/thanu2509/leetcode/tree/master/0485-max-consecutive-ones) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/thanu2509/leetcode/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/thanu2509/leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/thanu2509/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/thanu2509/leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/thanu2509/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thanu2509/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/thanu2509/leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/thanu2509/leetcode/tree/master/0125-valid-palindrome) |
