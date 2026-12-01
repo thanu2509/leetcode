@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thanu2509/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/thanu2509/leetcode/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/thanu2509/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/thanu2509/leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/thanu2509/leetcode/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thanu2509/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -39,12 +40,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/thanu2509/leetcode/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/thanu2509/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/thanu2509/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/thanu2509/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/thanu2509/leetcode/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/thanu2509/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/thanu2509/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
@@ -73,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/thanu2509/leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/thanu2509/leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -90,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/thanu2509/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -98,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/thanu2509/leetcode/tree/master/0011-container-with-most-water) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/thanu2509/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
